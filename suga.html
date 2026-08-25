@@ -1,0 +1,504 @@
+Sure — here is a single-file purple portfolio for Yasaswini Narayanam. Save it as index.html; no separate CSS file is needed.
+
+Yasaswini Narayanam Purple Portfolio
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yasaswini Narayanam | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d0615;
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 20px 8%;
+            background: #160a24;
+            border-bottom: 1px solid #3b1761;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #c084fc;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c084fc;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 90vh;
+            padding: 80px 8%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+
+            background:
+                radial-gradient(
+                    circle at 80% 40%,
+                    #581c87 0%,
+                    transparent 30%
+                ),
+                #0d0615;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero-content .hello {
+            color: #c084fc;
+            font-size: 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin: 10px 0;
+        }
+
+        .hero h2 {
+            color: #a855f7;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #d1c4dc;
+            margin-bottom: 30px;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+
+            background: #9333ea;
+            color: white;
+
+            text-decoration: none;
+            border-radius: 25px;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #c084fc;
+            transform: translateY(-3px);
+        }
+
+        /* Profile Circle */
+        .profile {
+            width: 280px;
+            height: 280px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 50%;
+
+            background: linear-gradient(
+                135deg,
+                #7e22ce,
+                #c084fc
+            );
+
+            box-shadow: 0 0 60px #7e22ce;
+        }
+
+        .profile span {
+            font-size: 90px;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            color: #c084fc;
+            margin-bottom: 45px;
+        }
+
+        /* About */
+        .about {
+            max-width: 850px;
+            margin: auto;
+
+            padding: 35px;
+
+            background: #1b0d29;
+            border-radius: 15px;
+
+            border-left: 5px solid #a855f7;
+
+            text-align: center;
+        }
+
+        .about p {
+            color: #d1c4dc;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            padding: 18px 35px;
+
+            background: #1b0d29;
+            border: 1px solid #6b21a8;
+
+            border-radius: 10px;
+
+            color: #d8b4fe;
+
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #7e22ce;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* Projects */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project {
+            padding: 30px;
+
+            background: #1b0d29;
+            border-radius: 15px;
+
+            border: 1px solid #3b1761;
+
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-8px);
+            border-color: #a855f7;
+
+            box-shadow:
+                0 10px 30px
+                rgba(168, 85, 247, 0.2);
+        }
+
+        .project h3 {
+            color: #c084fc;
+            margin-bottom: 15px;
+        }
+
+        .project p {
+            color: #cfc1d9;
+            margin-bottom: 20px;
+        }
+
+        .project a {
+            color: #a855f7;
+            text-decoration: none;
+        }
+
+        /* Contact */
+        .contact {
+            max-width: 650px;
+            margin: auto;
+
+            padding: 40px;
+
+            background: #1b0d29;
+            border-radius: 15px;
+
+            text-align: center;
+        }
+
+        .contact p {
+            margin-bottom: 20px;
+            color: #d1c4dc;
+        }
+
+        /* Footer */
+        footer {
+            padding: 25px;
+
+            text-align: center;
+
+            background: #160a24;
+            color: #aaa;
+
+            border-top: 1px solid #3b1761;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero h2 {
+                font-size: 25px;
+            }
+
+            .profile {
+                width: 210px;
+                height: 210px;
+            }
+
+            .profile span {
+                font-size: 70px;
+            }
+
+            .projects {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Yasaswini</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Home -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="hello">Hello, I'm</p>
+
+            <h1>Yasaswini Narayanam</h1>
+
+            <h2>Web Developer</h2>
+
+            <p>
+                I am a passionate developer interested in creating
+                beautiful, responsive and user-friendly websites.
+                I enjoy learning new technologies and building
+                creative projects.
+            </p>
+
+            <a href="#projects" class="btn">
+                View My Work
+            </a>
+
+        </div>
+
+
+        <div class="profile">
+            <span>👩‍💻</span>
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+
+            <p>
+                Hi! I'm <strong>Yasaswini Narayanam</strong>.
+                I am a beginner web developer who enjoys designing
+                websites and learning programming.
+                My goal is to improve my technical skills and
+                create useful and creative web applications.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+    <section id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Git</div>
+            <div class="skill">GitHub</div>
+            <div class="skill">Web Design</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects">
+
+            <div class="project">
+
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A personal portfolio website created using
+                    HTML and CSS with a modern purple theme.
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>Login Page</h3>
+
+                <p>
+                    A simple and attractive login page designed
+                    using HTML and CSS.
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>Web Project</h3>
+
+                <p>
+                    A responsive website created as part of my
+                    web development learning journey.
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact">
+
+            <p>
+                Interested in working together?
+                Feel free to contact me.
+            </p>
+
+            <a
+                href="mailto:your-email@example.com"
+                class="btn">
+                Email Me
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Yasaswini Narayanam.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
